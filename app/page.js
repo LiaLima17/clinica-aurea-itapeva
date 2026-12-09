@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { clinic, treatments, differentials } from "../lib/data";
 import BookingSteps from "../components/BookingSteps";
@@ -34,12 +33,11 @@ export default function Home() {
             </Link>
           </div>
           <div className="hero-frame">
-            <Image
+            <img
               src="/images/hero.jpg"
               alt="Consultório da ÁUREA — ambiente claro e acolhedor"
               width={1600}
               height={1000}
-              priority
             />
             <div className="hero-seal" aria-hidden="true">
               <span>Á</span>
@@ -88,7 +86,7 @@ export default function Home() {
             {featured.map((treatment, index) => (
               <article className="treatment-card" key={treatment.slug}>
                 <div className="thumb">
-                  <Image
+                  <img
                     src={treatmentImages[treatment.slug]}
                     alt={treatment.name}
                     width={800}
@@ -124,7 +122,7 @@ export default function Home() {
         <div className="container">
           <div className="about-grid">
             <div className="about-frame">
-              <Image
+              <img
                 src="/images/clinica.jpg"
                 alt="Interior da clínica ÁUREA"
                 width={1200}

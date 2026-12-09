@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { clinic, treatments } from "../../lib/data";
 import BookingSteps from "../../components/BookingSteps";
@@ -43,7 +42,7 @@ export default function Tratamentos() {
             {treatments.map((treatment, index) => (
               <article className="treatment-card" key={treatment.slug}>
                 <div className="thumb">
-                  <Image
+                  <img
                     src={images[index % images.length]}
                     alt={treatment.name}
                     width={800}

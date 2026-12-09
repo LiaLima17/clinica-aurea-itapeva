@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { clinic, differentials } from "../../lib/data";
 import CtaBand from "../../components/CtaBand";
@@ -29,7 +28,7 @@ export default function AClinica() {
         <div className="container">
           <div className="about-grid">
             <div className="about-frame">
-              <Image
+              <img
                 src="/images/recepcao.jpg"
                 alt="Recepção da clínica ÁUREA"
                 width={1200}
@@ -67,7 +66,7 @@ export default function AClinica() {
 
       <section className="dra-strip" aria-label="Dra. Maria Fernanda Antunes">
         <div className="container dra-inner">
-          <Image
+          <img
             className="dra-photo"
             src="/images/dra.jpg"
             alt="Dra. Maria Fernanda Antunes"
@@ -102,9 +101,9 @@ export default function AClinica() {
             <div className="rule" />
           </div>
           <div className="gallery-grid">
-            <Image src="/images/clinica.jpg" alt="Interior da clínica" width={800} height={600} />
-            <Image src="/images/consultorio.jpg" alt="Consultório" width={800} height={600} />
-            <Image src="/images/detalhe.jpg" alt="Detalhe do ambiente" width={800} height={600} />
+            <img src="/images/clinica.jpg" alt="Interior da clínica" width={800} height={600} />
+            <img src="/images/consultorio.jpg" alt="Consultório" width={800} height={600} />
+            <img src="/images/detalhe.jpg" alt="Detalhe do ambiente" width={800} height={600} />
           </div>
           <div className="center-cta">
             <Link className="btn btn-dark" href="/contato">
